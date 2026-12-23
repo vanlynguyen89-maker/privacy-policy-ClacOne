@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CalcOne – Privacy Policy</title>
-<meta name="description" content="Privacy policy of the CalcOne Android app by LN Global. CalcOne does not collect, share or sell personal data.">
+<meta name="description" content="Privacy policy of the CalcOne Android app by LN Global: what stays on your device, and the data Google AdMob uses to show ads.">
 <style>
   :root { --bg: #F5F2EC; --panel: #FFFFFF; --text: #15181F; --muted: #5E6572; --gold: #8A652A; --line: rgba(20,22,30,.1); }
   @media (prefers-color-scheme: dark) { :root { --bg: #0A0C11; --panel: #12161E; --text: #EEF0F4; --muted: #9AA2B1; --gold: #D6B77C; --line: rgba(255,255,255,.09); } }
@@ -33,7 +33,7 @@
 <main>
   <header>
     <h1>CalcOne – Privacy Policy</h1>
-    <div class="muted">Effective date: December 22, 2026</div>
+    <div class="muted">Effective date: December 24, 2026</div>
   </header>
 
   <section id="en" lang="en">
@@ -43,9 +43,11 @@
     <div class="summary">
       <strong>Summary</strong>
       <ul>
-        <li>CalcOne <strong>does not collect, share or sell</strong> your personal data.</li>
-        <li>No account, no ads, no analytics or tracking tools.</li>
+        <li>We (LN Global) <strong>do not collect or sell</strong> your personal data, and CalcOne needs no account.</li>
+        <li>CalcOne shows <strong>ads from Google AdMob</strong>. To show and measure ads, the Google Mobile Ads SDK collects some device data, such as the advertising ID, approximate location from your IP address and ad interactions (section 3).</li>
+        <li>In the EEA, the UK and Switzerland you are asked for consent first, and you can change your choice at any time in <em>Settings → Ads</em>.</li>
         <li>Your calculations, history and settings are stored <strong>only on your device</strong>.</li>
+        <li>If you scan an expression from a photo, the text is read <strong>on your device</strong> by Google ML Kit; the photo is not uploaded (section 5).</li>
         <li>The app uses the internet only to download <strong>currency exchange rates</strong> when you open the Currency converter, and the <strong>app list</strong> when you open Store; these requests contain no personal information.</li>
       </ul>
     </div>
@@ -56,6 +58,7 @@
       <li>Settings: language, country, light/dark theme, text size, full-screen mode, start screen.</li>
       <li>Calculation history, favorite and recently used tools, memory variables (A, B, C, M…) and the accounting tape.</li>
       <li>The most recently downloaded exchange-rate table (for offline use).</li>
+      <li>The last photo taken for scanning an expression (replaced by the next scan).</li>
     </ul>
     <p>We do <strong>not</strong> receive and cannot access this data. It is never sent to our servers (CalcOne has no servers of its own).</p>
     <p><strong>Android backup:</strong> if you have turned on Android/Google backup on your device, the system may include this data in a backup stored in your Google account, according to your settings and Google’s policies. You can turn backup off in your phone’s Settings.</p>
@@ -72,35 +75,56 @@
 
     <p><strong>Store:</strong> when you open Store (our other apps), CalcOne downloads a public list from Google Sheets (<code>docs.google.com</code>) and app icons from Google Drive (<code>drive.google.com</code>). The request contains no personal information; Google may log standard technical information such as your IP address under Google’s policies. The list is kept on the device so it also opens offline. The “Open Google Play” button opens the app’s page on Google Play.</p>
 
-    <h2>3. Region and default currency</h2>
+    <h2>3. Advertising (Google AdMob)</h2>
+    <p>CalcOne is free and is funded by ads served by <strong>Google AdMob</strong> (Google LLC / Google Ireland Limited). A banner appears at the top of the screen; no ads are shown in exam mode or in the floating calculator. You can also choose to watch a short video ad (a “rewarded” ad) in <em>Settings → Ads</em> to turn ads off for 1 hour.</p>
+    <p>To show ads, limit how often you see them, measure their performance and prevent fraud, the Google Mobile Ads SDK built into the app collects and sends to Google:</p>
+    <ul>
+      <li>Device identifiers: the <strong>advertising ID</strong> (or, where it is unavailable, the app set ID) and basic device information (model, operating system, language, screen size).</li>
+      <li><strong>Approximate location</strong> derived from your IP address (not GPS).</li>
+      <li><strong>Ad interactions</strong>: which ads were shown and whether you tapped them.</li>
+      <li>Diagnostics such as crash logs and performance data of the ads SDK.</li>
+    </ul>
+    <p>This data is sent encrypted (HTTPS) and is processed by Google under its own policies; we do not receive data that identifies you. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+    <p><strong>Your choices:</strong></p>
+    <ul>
+      <li>In the EEA, the UK and Switzerland, CalcOne shows Google’s consent message (User Messaging Platform) before ads are personalized. You can change your choice at any time in <em>Settings → Ads → Ad privacy choices</em>.</li>
+      <li>On any Android device you can reset or delete your advertising ID, or opt out of personalized ads, in <em>Android Settings → Privacy → Ads</em> (or <em>Google → Ads</em>).</li>
+      <li>Ads in CalcOne are limited to content suitable for general audiences, with parental guidance at most.</li>
+    </ul>
+    <p>Your calculations, history and settings are <strong>never</strong> shared with Google or any advertiser.</p>
+
+    <h2>4. Region and default currency</h2>
     <p>To suggest your local currency, CalcOne reads the <strong>time zone</strong> and <strong>language</strong> set on your device. This happens on the device and is not sent anywhere. CalcOne does <strong>not</strong> use GPS and does not request location permission.</p>
 
-    <h2>4. Permissions</h2>
+    <h2>5. Permissions</h2>
     <table>
       <tr><th>Permission</th><th>Purpose</th></tr>
-      <tr><td>Internet</td><td>Only to download exchange rates and the Store app list (section 2).</td></tr>
+      <tr><td>Internet</td><td>To download exchange rates and the Store app list (section 2) and to load ads (section 3).</td></tr>
+      <tr><td>Advertising ID</td><td>Used by the Google Mobile Ads SDK to show and measure ads (section 3).</td></tr>
       <tr><td>Vibrate</td><td>A light haptic tick on key presses.</td></tr>
       <tr><td>Display over other apps</td><td>The floating calculator. Used only if you turn this feature on and allow it in system settings.</td></tr>
       <tr><td>Foreground service</td><td>Keeps the floating calculator running while you use other apps; it always shows a notification so you can close it at any time.</td></tr>
     </table>
-    <p>CalcOne does <strong>not</strong> access your camera, microphone, contacts, location, messages, photos or files.</p>
+    <p><strong>Scanning an expression from a photo (optional):</strong> when you tap the scan button, CalcOne opens your phone’s own camera app or the system photo picker. CalcOne does not request the camera permission and can only see the one photo you take or pick. The text in that photo is recognized <strong>on the device</strong> by Google ML Kit (provided through Google Play services); the photo itself is not uploaded to us or to Google. A photo taken for scanning is kept in the app’s private storage only until the next scan. Google Play services may send Google basic diagnostics about ML Kit (for example performance and error information), which never include the photo or the recognized text.</p>
+    <p><strong>Restoring a backup:</strong> if you choose to restore a CalcOne backup file, the system file picker opens and CalcOne reads only the file you pick.</p>
+    <p>CalcOne does <strong>not</strong> request the camera, microphone, contacts, location, storage or messaging permissions, and it does not browse your photos or files.</p>
 
-    <h2>5. Exporting, sharing and printing</h2>
+    <h2>6. Exporting, sharing and printing</h2>
     <p>When you choose to export results (PDF, Excel, CSV) or share them, CalcOne creates the file in <em>Download/CalcOne</em> on your device or opens the Android share sheet. You choose which app receives it. The <strong>Share CalcOne</strong> button only sends the app’s download link to the app you pick (Facebook, X…); CalcOne never posts on your behalf. CalcOne does not read other files on your device.</p>
 
-    <h2>6. Children</h2>
-    <p>CalcOne is a utility for everyone, including students, but it is not directed at children under 13. Because the app collects no personal data, no data from children is collected.</p>
+    <h2>7. Children</h2>
+    <p>CalcOne is a utility for everyone, including students, but it is not directed at children under 13. We do not knowingly collect personal data from children. If you believe a child under 13 has used the app, you can reset the device’s advertising ID as described in section 3 or contact us.</p>
 
-    <h2>7. Retention and deletion</h2>
-    <p>Data stays on your device until you delete it. You can clear history inside the app, delete everything via <em>Android Settings → Apps → CalcOne → Storage → Clear data</em>, or uninstall the app.</p>
+    <h2>8. Retention and deletion</h2>
+    <p>Data stored by CalcOne stays on your device until you delete it. You can clear history inside the app, delete everything via <em>Android Settings → Apps → CalcOne → Storage → Clear data</em>, or uninstall the app. Data collected by Google for advertising is kept and deleted according to Google’s policies; you can reset or delete your advertising ID at any time (section 3).</p>
 
-    <h2>8. Security</h2>
-    <p>Data is kept in the private storage Android reserves for CalcOne, which other apps cannot read. Exchange-rate requests are sent over encrypted HTTPS connections.</p>
+    <h2>9. Security</h2>
+    <p>Data is kept in the private storage Android reserves for CalcOne, which other apps cannot read. Exchange-rate requests and ad requests are sent over encrypted HTTPS connections.</p>
 
-    <h2>9. Changes to this policy</h2>
+    <h2>10. Changes to this policy</h2>
     <p>If this policy changes, we will update this page and the effective date at the top. Significant changes will also be mentioned in the Google Play release notes.</p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>Questions about this policy: <strong>LN Global</strong> · Email: <a href="mailto:lnglobal.official0@gmail.com">lnglobal.official0@gmail.com</a></p>
   </section>
 </main>
